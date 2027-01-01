@@ -71,6 +71,32 @@ Se identificó un bridge con cuatro interfaces Ethernet y dos interfaces inalám
 
 No se realizaron cambios de configuración. Las pruebas individuales de puertos, la revisión de la configuración inicial y el establecimiento de una administración aislada quedan pendientes.
 
+## Evidencias
+
+### Inspección física
+
+![MikroTik hAP ac²](./evidence/mikrotik-physical.png)
+
+Equipo utilizado en el laboratorio.
+
+### Recursos del sistema
+
+![Recursos del sistema](./evidence/router-resources.png)
+
+Verificación de CPU, memoria RAM, almacenamiento y versión de RouterOS.
+
+### Interfaces de red
+
+![Interfaces de red](./evidence/router-interfaces.png)
+
+Identificación de interfaces físicas y lógicas. Las direcciones MAC han sido ocultadas por privacidad.
+
+### Bridge y conmutación
+
+![Puertos del bridge](./evidence/bridge-ports.png)
+
+Verificación de los miembros del bridge y del hardware offloading.
+
 ## Referencias
 
 - [Ficha oficial del MikroTik hAP ac²](https://mikrotik.com/product/hap_ac2)
