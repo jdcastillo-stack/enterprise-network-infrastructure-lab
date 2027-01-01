@@ -43,6 +43,8 @@ Se realizaron las siguientes actividades:
 - Inspección de interfaces físicas y lógicas.
 - Verificación del nivel de licencia.
 
+**Documentación técnica:** [RTR-01 — MikroTik hAP ac²](./RTR-01-MikroTik.md)
+
 ## 6. Hallazgos técnicos
 
 - El router dispone de cinco puertos Gigabit Ethernet.
