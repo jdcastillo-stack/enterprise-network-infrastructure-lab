@@ -77,7 +77,7 @@ No se realizaron cambios de configuración. Las pruebas individuales de puertos,
 
 ![MikroTik hAP ac²](./evidence/mikrotik-physical.png)
 
-Equipo utilizado en el laboratorio.
+Equipo utilizado en el laboratorio (imagen de referencia).
 
 ### Recursos del sistema
 
